@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gandha-Siri</string>
+    <string name="main_message">Native Gandha-Siri shell.\nRoom stores trees and alerts locally — extend this Activity with your dashboard UI.</string>
+</resources>

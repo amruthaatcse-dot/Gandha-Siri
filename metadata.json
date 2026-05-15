@@ -1,0 +1,6 @@
+{
+  "name": "Gandha-Siri",
+  "description": "Smart Sandalwood Protection and Monitoring System using GenAI for digital tree management and security.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": []
+}
